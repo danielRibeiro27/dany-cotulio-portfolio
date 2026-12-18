@@ -1,0 +1,31 @@
+.upload main { max-width: 980px; margin: 0 auto; padding: 36px 24px 80px; }
+.upload .masthead { position: static; border-bottom: 10px solid var(--olive-mid); }
+.upload h1 { font-size: clamp(2rem, 4vw, 2.875rem); text-align: center; }
+.see { margin: 4px 0 28px; text-align: center; }
+.drop { position: relative; display: block; padding: 52px 24px; border: 6px solid var(--olive); background: var(--cream); text-align: center; cursor: pointer; transition: background-color .18s; }
+.drop:hover, .drop.over { background: #EAE4D2; }
+.drop input { position: absolute; inset: 0; width: 100%; height: 100%; opacity: 0; cursor: pointer; }
+.drop:focus-within { outline: 3px solid var(--blue); outline-offset: 3px; }
+.drop-title { display: block; font: 400 1.75rem/1.4 var(--serif); }
+#status { min-height: 24px; margin: 14px 0 32px; }
+#status .bad { color: #B3261E; }
+.list-head { display: flex; flex-wrap: wrap; justify-content: space-between; align-items: baseline; gap: 8px 24px; padding-bottom: 12px; border-bottom: 2px solid var(--ink); }
+.upload section h2 { font-size: 1.875rem; }
+.check { display: flex; align-items: center; gap: 10px; min-height: 44px; }
+.check input { flex: none; width: 20px; height: 20px; margin: 0; accent-color: var(--tomato-deep); }
+#empty { padding: 24px 0; }
+.items li { display: grid; grid-template-columns: 124px 1fr 1fr auto; gap: 4px 18px; align-items: end; padding: 18px 0; border-bottom: 1px solid #B9B3A4; }
+.items .thumb { grid-row: 1 / 3; width: 124px; height: 124px; object-fit: cover; background: var(--gray); }
+.items .state { grid-column: 2 / -1; margin-bottom: auto; font-size: .875rem; }
+.items button { min-height: 46px; padding: 0 4px; border: 0; background: none; text-decoration: underline; text-underline-offset: .25em; }
+.publish { margin-top: 64px; }
+.publish p { max-width: 60ch; margin-top: 8px; }
+.publish ol { margin: 12px 0 26px; padding-left: 1.4em; list-style: decimal; }
+.publish li { padding: 4px 0; }
+@media (max-width: 800px) {
+  .items li { grid-template-columns: 96px 1fr; gap: 10px 14px; align-items: start; }
+  .items .thumb { grid-row: 1 / 5; width: 96px; height: 96px; }
+  .items .state { grid-column: 2; }
+  .items button { justify-self: start; }
+  .publish .btn { width: 100%; font-size: 1.1875rem; }
+}
